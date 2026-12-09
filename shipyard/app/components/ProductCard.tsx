@@ -12,7 +12,7 @@ export default function ProductCard({ product }: ProductCardProps) {
       <div className={`product-art ${product.color}`}>
         <Image
           src={product.image}
-          alt={`${product.name} product photograph`}
+          alt={product.imageAlt}
           width={480}
           height={360}
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"

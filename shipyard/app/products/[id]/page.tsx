@@ -48,7 +48,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
         <Link href="/#catalog" className="back-link">← Back to the collection</Link>
         <div className="detail-grid">
           <div className={`detail-image-wrap ${product.color}`}>
-            <Image src={product.image} alt={`${product.name} product photograph`} width={960} height={720} priority sizes="(max-width: 800px) 100vw, 55vw" />
+            <Image src={product.image} alt={product.imageAlt} width={960} height={720} priority sizes="(max-width: 800px) 100vw, 55vw" />
           </div>
           <section className="detail-copy">
             <span className="eyebrow">{product.category}</span>
