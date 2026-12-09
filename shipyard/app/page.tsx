@@ -1,6 +1,17 @@
+import type { Metadata } from "next";
+import dynamic from "next/dynamic";
 import Link from "next/link";
 import ProductCard from "./components/ProductCard";
 import { products } from "./data/products";
+
+const Reviews = dynamic(() => import("./components/Reviews"), {
+  loading: () => <div className="reviews-loading" aria-live="polite">Loading customer notes…</div>,
+});
+
+export const metadata: Metadata = {
+  title: "ShipYard — Thoughtful things, well made",
+  description: "Shop a considered collection of useful objects for your desk, your home, and wherever ideas happen.",
+};
 
 export default function HomePage() {
   return (
@@ -40,6 +51,7 @@ export default function HomePage() {
           {products.map((product) => <ProductCard key={product.id} product={product} />)}
         </div>
       </section>
+      <Reviews />
       <footer id="about" className="site-footer">
         <Link href="#top" className="brand">shipyard<span>®</span></Link>
         <p>Less, but better. Useful things for the way you live and work.</p>
