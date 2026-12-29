@@ -1,48 +1,24 @@
-# TypeTasks – Typed Task Manager
+# Daymark — Typed Task Manager
 
-A task manager project built with plain HTML, CSS, and TypeScript. This repository contains the typed task model for the TypeTasks Part 2 assignment.
+A custom task manager built with plain HTML, CSS, and TypeScript for TypeTasks Part 2.
 
-## Typed model
+## Features
+- Add tasks using the input or Enter key.
+- Advance tasks from Todo to In Progress to Done.
+- Filter the list by All, Todo, In Progress, and Done.
+- Render task titles safely with textContent.
+- Use typed model operations and strict DOM element types.
 
-model.ts defines:
-- Task interface with id, title, and status.
-- TaskStatus union: "todo" | "in-progress" | "done".
-- addTask to add a task with its initial Todo status.
-- updateTaskStatus to change a task's status.
-- filterByStatus to return tasks for a selected status or all tasks.
-- removeTask as an additional typed operation.
-
-All operations accept readonly task arrays and return new arrays rather than mutating the input.
-
-## TypeScript configuration and build
-
-The project uses strict TypeScript checking, NodeNext module resolution, ESNext output, declaration files, and source maps.
-
-Install the compiler and run the build:
-
+## Build
 ```bash
 npm install
 npm run build
 ```
+The TypeScript compiler builds model.ts and app.ts into browser-ready JavaScript. The generated model.js and app.js files are committed for static hosting.
 
-The build command runs tsc --pretty false. It compiles model.ts into model.js, with declaration and source-map outputs.
-
-## Repository
-
-https://github.com/manoharyanala/manu
-
-## Assignment branch
-
-part-2-ui-ship
-
-## Live demo
-
-Not deployed yet.
+## Links
+- Repository: https://github.com/manoharyanala/manu
+- Live app: https://manoharyanala.github.io/manu/
 
 ## Author
-
 Manohar
-
----
-
-**Assignment:** TypeTasks – Part 2 of 2 (UI and Deployment)

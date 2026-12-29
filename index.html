@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#172554"><meta name="description" content="A simple, typed task manager to keep your day moving.">
+<title>Daymark — Your task space</title><link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body><main class="page-shell">
+<header class="topbar"><a class="brand" href="./" aria-label="Daymark home"><span class="brand-mark">D</span> daymark</a><span class="top-note">A little progress, every day.</span></header>
+<section class="hero" aria-labelledby="page-title"><p class="eyebrow">YOUR PERSONAL TASK SPACE</p><h1 id="page-title">Make room for<br><span>what matters.</span></h1><p class="intro">One clear next step is all it takes to get moving.</p></section>
+<section class="workspace" aria-label="Task manager">
+<div class="add-form"><label class="sr-only" for="title">New task</label><input id="title" type="text" maxlength="120" placeholder="What would you like to get done?" autocomplete="off"><button id="add-task" class="add-button" type="button">Add task <span aria-hidden="true">+</span></button></div>
+<div class="list-heading"><div><p class="eyebrow">YOUR WORKFLOW</p><h2>Tasks <span id="task-count">0 tasks</span></h2></div>
+<div class="filters" role="group" aria-label="Filter tasks"><button type="button" class="filter-button active" data-filter="all" aria-pressed="true">All</button><button type="button" class="filter-button" data-filter="todo" aria-pressed="false">To do</button><button type="button" class="filter-button" data-filter="in-progress" aria-pressed="false">In progress</button><button type="button" class="filter-button" data-filter="done" aria-pressed="false">Done</button></div></div>
+<ul id="task-list" class="task-list" aria-live="polite"></ul><p class="footnote">Keep it simple. Keep it moving.</p></section>
+<footer>Designed and built by Manohar · Powered by TypeScript</footer></main></body></html>
