@@ -1,7 +1,1 @@
-{
-  "name": "typetasks",
-  "private": true,
-  "type": "module",
-  "scripts": { "build": "tsc --pretty false" },
-  "devDependencies": { "typescript": "^5.8.3" }
-}
+{"name":"daymark-typetasks","private":true,"type":"module","scripts":{"build":"tsc --pretty false"},"devDependencies":{"typescript":"^5.8.3"}}
