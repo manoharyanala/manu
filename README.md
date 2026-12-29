@@ -1,37 +1,31 @@
 # TypeTasks – Typed Task Manager
 
-A task manager project built with plain HTML, CSS, and TypeScript. This repository is being used for the TypeTasks Part 2 UI and deployment assignment.
+A task manager project built with plain HTML, CSS, and TypeScript. This repository contains the typed task model for the TypeTasks Part 2 assignment.
 
-## Planned features
+## Typed model
 
-- Add tasks through an input field and Add button.
-- Display tasks with their current status.
-- Update task status between Todo, In Progress, and Done.
-- Filter tasks by status: All, Todo, In Progress, and Done.
-- Use TypeScript types for task data and DOM interactions.
+model.ts defines:
+- Task interface with id, title, and status.
+- TaskStatus union: "todo" | "in-progress" | "done".
+- addTask to add a task with its initial Todo status.
+- updateTaskStatus to change a task's status.
+- filterByStatus to return tasks for a selected status or all tasks.
+- removeTask as an additional typed operation.
 
-## Technologies
+All operations accept readonly task arrays and return new arrays rather than mutating the input.
 
-- HTML5
-- CSS3
-- TypeScript
-- Git and GitHub
+## TypeScript configuration and build
 
-## Compile TypeScript
+The project uses strict TypeScript checking, NodeNext module resolution, ESNext output, declaration files, and source maps.
 
-Install TypeScript as a development dependency if it is not already installed:
-
-```bash
-npm install --save-dev typescript
-```
-
-Compile the project using the repository's TypeScript configuration:
+Install the compiler and run the build:
 
 ```bash
-npx tsc
+npm install
+npm run build
 ```
 
-Open `index.html` in a browser after the required HTML, CSS, and compiled JavaScript files have been added.
+The build command runs tsc --pretty false. It compiles model.ts into model.js, with declaration and source-map outputs.
 
 ## Repository
 
@@ -39,11 +33,11 @@ https://github.com/manoharyanala/manu
 
 ## Assignment branch
 
-`part-2-ui-ship`
+part-2-ui-ship
 
 ## Live demo
 
-Not deployed yet. Add the public deployment URL here after publishing the application.
+Not deployed yet.
 
 ## Author
 
