@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Metadata } from "next";
 import dynamic from "next/dynamic";
 import Link from "next/link";
@@ -33,9 +34,15 @@ export default function HomePage() {
         </div>
         <div className="hero-art" aria-label="Illustration of a curated collection of everyday objects">
           <div className="hero-sun" />
-          <span className="hero-object hero-object-one">📓</span>
-          <span className="hero-object hero-object-two">☕</span>
-          <span className="hero-object hero-object-three">💡</span>
+          <Image
+            src="/products/field-notebook.svg"
+            alt="Open cream Field Notes notebook from the ShipYard collection"
+            width={480}
+            height={360}
+            priority
+            sizes="(max-width: 800px) 86vw, 38vw"
+            className="hero-product-image"
+          />
           <span className="hero-caption">OBJECTS WITH PURPOSE / EST. 2026</span>
         </div>
       </section>
